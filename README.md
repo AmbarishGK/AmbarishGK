@@ -1,39 +1,60 @@
+## Hi, I'm Ambarish 👋
 
-### Check out my [YT Channel: Ambarish G K](https://www.youtube.com/@AmbarishGK/videos) 
-##### 
-I'm a MS Computer Engineering Grad Student in San Jose State University working as a **Research Assistant**. A problem solver who loves exploring diverse domains from IoT and robotics to full-stack development and AI. I enjoy tackling challenges, learning new technologies, and building innovative solutions across different fields.
-Check out my projects and repos at [Ambarish Online](https://ambarishgk.github.io/) website;
+Physical AI engineer. I build perception, reasoning, and autonomy systems for humanoid robots and autonomous vehicles. I like figuring out what a system actually needs versus what it says it needs.
 
-##### BIO
+---
 
-- 🏢 I'm currently working at **San Jose State University Research Foundation** as a **Research Assistant**
-- ⚙️ I use:  Python, C++, JavaScript, Shell, PowerShell, Go, Docker, ROS2 (`.py`, `.cpp`,`.js`, `.sh`, `.ps1`, `.go`, `.docker`)
-- 🌍 I'm mostly active within the **Software Development and Research**
-- 💬 Ping me about **Jobs**, **IoT**, **SaaS**, **backend development**, **design thinking**
-- 💻 Domains worked: **Robotics**,IoT Edge platform , Mar-tech, Consumer IoT, 
+### 🔭 Currently building
 
+**[MoRAL](https://huggingface.co/AmbarishGK/moral-v4-nuscenes)** - VLM fine-tuned for 3D autonomous driving scene reasoning on nuScenes. BEV + radar inputs, zone F1=0.89, 42 tok/s at 4.61 GB VRAM. Fine-tuned 2B outperforms zero-shot 8B on safety-critical decisions. `IEEE IMC 2026 under review`
 
-##### HOBBIES
+**Toborlife** - Real-time multimodal data pipelines for Unitree G1 humanoids and Go2 quadrupeds. MCAP/zstd, Parquet, LiveKit WebRTC teleoperation, Jetson Thor/AGX fleet feeding VLA and RL training.
 
-- 🏀 Basketball
-- 🚵🏽‍♂️ Cycling
-- 🥾 Trekking
-- 🏍️ long drive
-- 🐲 Dungeons & Dragons
-- 📚 Books
-- 🎥 Movies
+**SJSU IAS Lab** - Sensor fusion combining LiDAR and stereo cameras, PointPillars 3D detection, ROS2 nav stack, SLAM, NVIDIA Warp GPU acceleration across 50+ Jetson Orin/Nano devices.
 
-<!--
-**AmbarishGK/AmbarishGK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🛠 Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![ROS2](https://img.shields.io/badge/ROS2-22314E?style=flat&logo=ros&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat&logo=nvidia&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+
+**Robotics:** ROS2, Isaac Sim, Isaac Lab, MuJoCo, Gazebo, SLAM, sensor fusion, sim-to-real
+
+**AI / ML:** PyTorch, LoRA fine-tuning, VLMs, vLLM, CUDA, NVIDIA Warp
+
+**Perception:** LiDAR, stereo cameras, radar, BEV, PointPillars, nuScenes, ICP/NDT
+
+**Languages:** Python, C++, Go, TypeScript, Bash, SQL
+
+---
+
+### 📦 Background
+
+3 years production SWE at SmartHub.ai: 10K+ cameras, 15K+ devices across enterprise clients, 97% OTA pipeline improvement (5 hours to 7 minutes), Python and Golang SDKs adopted by 4K+ devices, YOLO models on live security feeds.
+
+---
+
+### 🎮 Hobbies
+
+🏀 Basketball &nbsp; 🚵🏽‍♂️ Cycling &nbsp; 🥾 Trekking &nbsp; 🏍️ Long drives &nbsp; 🐲 D&D &nbsp; 📚 Books &nbsp; 🎥 Movies
+
+---
+
+### 💼 Open to work
+
+Robotics SWE · ML/AI Engineer · AI Agent Systems · SWE | US-based, open to relocation, May 2026
+
+---
+
+[🌐 ambarishgk.me](https://ambarishgk.me) &nbsp;|&nbsp;
+[🤗 HuggingFace](https://huggingface.co/AmbarishGK) &nbsp;|&nbsp;
+[💼 LinkedIn](https://linkedin.com/in/ambarishgk) &nbsp;|&nbsp;
+[▶️ YouTube](https://youtube.com/@AmbarishGK) &nbsp;|&nbsp;
+[✍️ Medium](https://medium.com/@AmbarishGK)
