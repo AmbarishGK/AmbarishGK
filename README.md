@@ -2,15 +2,29 @@
 
 Physical AI engineer. I build perception, reasoning, and autonomy systems for humanoid robots and autonomous vehicles. I like figuring out what a system actually needs versus what it says it needs.
 
+Robotics Engineer at [Toborlife.ai](https://toborlife.ai) · M.S. Computer Engineering, SJSU
+
+**[🌐 Portfolio: ambarishgk.me](https://ambarishgk.me)** &nbsp;·&nbsp; [🤖 Robot Lab](https://ambarishgk.me/lab/) &nbsp;·&nbsp; [📄 Resume](https://ambarishgk.me/assets/Ambarish_Resume.pdf)
+
 ---
 
-### 🔭 Currently building
+### 🔭 Work
 
-**[MoRAL](https://huggingface.co/AmbarishGK/moral-v4-nuscenes)** - VLM fine-tuned for 3D autonomous driving scene reasoning on nuScenes. BEV + radar inputs, zone F1=0.89, 42 tok/s at 4.61 GB VRAM. Fine-tuned 2B outperforms zero-shot 8B on safety-critical decisions. `IEEE IMC 2026 under review`
+**[MoRAL](https://huggingface.co/AmbarishGK/moral-v4-nuscenes)** - VLM fine-tuned for 3D autonomous driving scene reasoning on nuScenes. BEV + radar inputs, zone F1=0.89, 42 tok/s at 4.61 GB VRAM. Fine-tuned 2B outperforms zero-shot 8B on safety-critical decisions. Presented at IEEE IMC 2026 in Fukuoka. [Paper](https://arxiv.org/abs/2608.02449)
 
 **Toborlife** - Real-time multimodal data pipelines for Unitree G1 humanoids and Go2 quadrupeds. MCAP/zstd, Parquet, LiveKit WebRTC teleoperation, Jetson Thor/AGX fleet feeding VLA and RL training.
 
-**SJSU IAS Lab** - Sensor fusion combining LiDAR and stereo cameras, PointPillars 3D detection, ROS2 nav stack, SLAM, NVIDIA Warp GPU acceleration across 50+ Jetson Orin/Nano devices.
+**SJSU research (Sep 2024 to May 2026)** - Sensor fusion combining LiDAR and stereo cameras, PointPillars 3D detection, ROS 2 nav stack, SLAM, NVIDIA Warp GPU acceleration across 50+ Jetson Orin/Nano devices.
+
+---
+
+### 🧪 Try it
+
+**[Robot Lab](https://ambarishgk.me/lab/)** - 34 real robot models (arms, robot dogs, humanoids, hands) you can move in the browser. [Source](https://github.com/AmbarishGK/lab)
+
+**[ROS 2 course](https://ambarishgk.github.io/ROS2-Tutorial/)** - free course, from the first node to Nav2. [Source](https://github.com/AmbarishGK/ROS2-Tutorial)
+
+**[PS5 DualSense ROS 2 wrapper](https://github.com/AmbarishGK/joy_ps5_ros2)** - use a PS5 controller for robot teleoperation.
 
 ---
 
@@ -25,7 +39,7 @@ Physical AI engineer. I build perception, reasoning, and autonomy systems for hu
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
 
-**Robotics:** ROS2, Isaac Sim, Isaac Lab, MuJoCo, Gazebo, SLAM, sensor fusion, sim-to-real
+**Robotics:** ROS 2, Isaac Sim, Isaac Lab, MuJoCo, Gazebo, SLAM, sensor fusion, sim-to-real
 
 **AI / ML:** PyTorch, LoRA fine-tuning, VLMs, vLLM, CUDA, NVIDIA Warp
 
@@ -49,12 +63,13 @@ Physical AI engineer. I build perception, reasoning, and autonomy systems for hu
 
 ### 💼 Open to work
 
-Robotics SWE · ML/AI Engineer · AI Agent Systems · SWE | US-based, open to relocation, May 2026
+Authorized to work in the US. Open to robotics roles and to relocation. More at [ambarishgk.me](https://ambarishgk.me).
 
 ---
 
 [🌐 ambarishgk.me](https://ambarishgk.me) &nbsp;|&nbsp;
 [🤗 HuggingFace](https://huggingface.co/AmbarishGK) &nbsp;|&nbsp;
 [💼 LinkedIn](https://linkedin.com/in/ambarishgk) &nbsp;|&nbsp;
+[🎓 Google Scholar](https://scholar.google.com/citations?user=sLWrPEAAAAAJ) &nbsp;|&nbsp;
 [▶️ YouTube](https://youtube.com/@AmbarishGK) &nbsp;|&nbsp;
 [✍️ Medium](https://medium.com/@AmbarishGK)
