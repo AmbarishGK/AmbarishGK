@@ -33,7 +33,7 @@ Robotics Engineer at [Toborlife.ai](https://toborlife.ai) · M.S. Computer Engin
 - Winner, Advanced Track (Track 2: research-grade industrial deployments), RoboHouse Hack, Menlo Park, Dec 2026, with "Let's check the weights"
 - First place, Cloudathon@SJSU 2026 (Cloud Competition), with a team first responder alert project using AWS and a vision-language model
 - Led a team of 6 and mentored 4 engineers at SmartHub.ai
-- ISSS Global Leader at SJSU (2024 to 2025), helping international students settle in
+- ISSS Global Leader at SJSU (2024 to 2025), helping international students settle in and speaking on ISSS student panels
 - Student Assistant at the ISSS front desk at SJSU, alongside the Global Leader role
 - Talk and poster at the NSF RINGS PI3 Meeting at Qualcomm (Feb 2025), for our lab's cooperative perception project
 - Volunteer at Humanoids Summit 2025, PyTorch Conference 2025, TechCrunch Disrupt 2025 and other robotics conferences
