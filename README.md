@@ -12,7 +12,7 @@ Robotics Engineer at [Toborlife.ai](https://toborlife.ai) · M.S. Computer Engin
 
 **[MoRAL](https://huggingface.co/AmbarishGK/moral-v4-nuscenes)** - VLM fine-tuned for 3D autonomous driving scene reasoning on nuScenes. BEV + radar inputs, zone F1=0.89, 42 tok/s at 4.61 GB VRAM. Fine-tuned 2B outperforms zero-shot 8B on safety-critical decisions. Presented at IEEE IMC 2026 in Fukuoka, proceedings to appear. [Paper](https://arxiv.org/abs/2608.02449)
 
-**Toborlife** - Real-time multimodal data pipelines for Unitree G1 humanoids and Go2 and A2 quadrupeds, including dexterous hand manipulation. MCAP/zstd, Parquet, LiveKit WebRTC teleoperation, Jetson Thor/AGX fleet feeding VLA and RL training.
+**Toborlife** - Real-time multimodal data pipelines for Unitree G1 humanoids and Go2 and A2 quadrupeds, including dexterous hand manipulation. I also work with the Unitree H2 humanoid. More on that work later, where I am allowed to share it. MCAP/zstd, Parquet, LiveKit WebRTC teleoperation, Jetson Thor/AGX fleet feeding VLA and RL training.
 
 **SJSU research (Sep 2024 to May 2026)** - Sensor fusion combining LiDAR and stereo cameras, PointPillars 3D detection, ROS 2 nav stack, SLAM, NVIDIA Warp GPU acceleration across 50+ Jetson Orin/Nano devices.
 
