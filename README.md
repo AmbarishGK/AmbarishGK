@@ -12,7 +12,7 @@ Robotics Engineer at [Toborlife.ai](https://toborlife.ai) · M.S. Computer Engin
 
 **[MoRAL](https://huggingface.co/AmbarishGK/moral-v4-nuscenes)** - VLM fine-tuned for 3D autonomous driving scene reasoning on nuScenes. BEV + radar inputs, zone F1=0.89, 42 tok/s at 4.61 GB VRAM. Fine-tuned 2B outperforms zero-shot 8B on safety-critical decisions. Presented at IEEE IMC 2026 in Fukuoka, proceedings to appear. [Paper](https://arxiv.org/abs/2608.02449)
 
-**Toborlife** - Real-time multimodal data pipelines for Unitree G1 humanoids and Go2 quadrupeds. MCAP/zstd, Parquet, LiveKit WebRTC teleoperation, Jetson Thor/AGX fleet feeding VLA and RL training.
+**Toborlife** - Real-time multimodal data pipelines for Unitree G1 humanoids and Go2 and A2 quadrupeds, including dexterous hand manipulation. MCAP/zstd, Parquet, LiveKit WebRTC teleoperation, Jetson Thor/AGX fleet feeding VLA and RL training.
 
 **SJSU research (Sep 2024 to May 2026)** - Sensor fusion combining LiDAR and stereo cameras, PointPillars 3D detection, ROS 2 nav stack, SLAM, NVIDIA Warp GPU acceleration across 50+ Jetson Orin/Nano devices.
 
@@ -30,9 +30,10 @@ Robotics Engineer at [Toborlife.ai](https://toborlife.ai) · M.S. Computer Engin
 
 ### 🏆 Leadership and recognition
 
-- Winner, Track 2 (research-grade industrial deployments), RoboHouse Hack, Menlo Park, Dec 2026, with "Let's check the weights"
+- Winner, Advanced Track (Track 2: research-grade industrial deployments), RoboHouse Hack, Menlo Park, Dec 2026, with "Let's check the weights"
 - Led a team of 6 and mentored 4 engineers at SmartHub.ai
-- ISSS Global Leader at SJSU, helping international students settle in
+- ISSS Global Leader at SJSU (2024 to 2025), helping international students settle in
+- Volunteer at the Humanoids Summit, PyTorch Conference and other robotics conferences
 - Mentored lab members on ROS 2, SLAM and sensor fusion, and teach a free [ROS 2 course](https://ambarishgk.github.io/ROS2-Tutorial/)
 
 ---
