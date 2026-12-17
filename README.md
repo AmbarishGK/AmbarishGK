@@ -1,6 +1,6 @@
 ## Hi, I'm Ambarish 👋
 
-Physical AI engineer. I build perception, reasoning, and autonomy systems for humanoid robots and autonomous vehicles. I like figuring out what a system actually needs versus what it says it needs.
+Physical AI engineer and researcher. I build perception, reasoning, and autonomy systems for humanoid robots and autonomous vehicles. I like figuring out what a system actually needs versus what it says it needs.
 
 Robotics Engineer at [Toborlife.ai](https://toborlife.ai) · M.S. Computer Engineering, SJSU
 
@@ -10,11 +10,30 @@ Robotics Engineer at [Toborlife.ai](https://toborlife.ai) · M.S. Computer Engin
 
 ### 🔭 Work
 
-**[MoRAL](https://huggingface.co/AmbarishGK/moral-v4-nuscenes)** - VLM fine-tuned for 3D autonomous driving scene reasoning on nuScenes. BEV + radar inputs, zone F1=0.89, 42 tok/s at 4.61 GB VRAM. Fine-tuned 2B outperforms zero-shot 8B on safety-critical decisions. Presented at IEEE IMC 2026 in Fukuoka. [Paper](https://arxiv.org/abs/2608.02449)
+**[MoRAL](https://huggingface.co/AmbarishGK/moral-v4-nuscenes)** - VLM fine-tuned for 3D autonomous driving scene reasoning on nuScenes. BEV + radar inputs, zone F1=0.89, 42 tok/s at 4.61 GB VRAM. Fine-tuned 2B outperforms zero-shot 8B on safety-critical decisions. Presented at IEEE IMC 2026 in Fukuoka, proceedings to appear. [Paper](https://arxiv.org/abs/2608.02449)
 
 **Toborlife** - Real-time multimodal data pipelines for Unitree G1 humanoids and Go2 quadrupeds. MCAP/zstd, Parquet, LiveKit WebRTC teleoperation, Jetson Thor/AGX fleet feeding VLA and RL training.
 
 **SJSU research (Sep 2024 to May 2026)** - Sensor fusion combining LiDAR and stereo cameras, PointPillars 3D detection, ROS 2 nav stack, SLAM, NVIDIA Warp GPU acceleration across 50+ Jetson Orin/Nano devices.
+
+---
+
+### 🔬 Research
+
+**Self-improving robot policies: [Agentic-Robotics](https://github.com/AmbarishGK/Agentic-Robotics)** - an agent proposes a change to a policy's weights, tests it on the same seeds before and after, and keeps it only if the gain beats the noise. Held-out checks, a second simulator and baselines included. Toy problems so far, and every number can be rerun on a laptop CPU with one script.
+
+**Small models that reason about space: MoRAL** - can a 2B VLM read a bird's-eye view of LiDAR and radar and make safe driving decisions? See Work above.
+
+**Robot learning data** - teleop and data pipelines for VLA training on real humanoid and quadruped robots at Toborlife.
+
+---
+
+### 🏆 Leadership and recognition
+
+- Winner, Track 2 (research-grade industrial deployments), RoboHouse Hack, Menlo Park, Dec 2026, with "Let's check the weights"
+- Led a team of 6 and mentored 4 engineers at SmartHub.ai
+- ISSS Global Leader at SJSU, helping international students settle in
+- Mentored lab members on ROS 2, SLAM and sensor fusion, and teach a free [ROS 2 course](https://ambarishgk.github.io/ROS2-Tutorial/)
 
 ---
 
