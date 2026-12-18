@@ -4,7 +4,7 @@ Physical AI engineer and researcher. I build perception, reasoning, and autonomy
 
 Robotics Engineer at [Toborlife.ai](https://toborlife.ai) · M.S. Computer Engineering, SJSU
 
-**[🌐 Portfolio: ambarishgk.me](https://ambarishgk.me)** &nbsp;·&nbsp; [🤖 Robot Lab](https://ambarishgk.me/lab/) &nbsp;·&nbsp; [📄 Resume](https://ambarishgk.me/assets/Ambarish_Resume.pdf)
+**[🌐 Portfolio: ambarishgk.me](https://ambarishgk.me)** &nbsp;·&nbsp; [🤖 Robot Lab](https://ambarishgk.me/lab/) &nbsp;·&nbsp; [📄 Resume (Aug 2025)](https://ambarishgk.me/assets/Ambarish_Resume.pdf)
 
 ---
 
