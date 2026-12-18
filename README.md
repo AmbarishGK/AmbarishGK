@@ -35,7 +35,7 @@ Robotics Engineer at [Toborlife.ai](https://toborlife.ai) · M.S. Computer Engin
 - Talk and poster at the NSF RINGS PI3 Meeting at Qualcomm (Feb 2025), for our lab's cooperative perception project
 - Volunteer at Humanoids Summit 2025, PyTorch Conference 2025, TechCrunch Disrupt 2025 and other robotics conferences
 - Supporting Member of the Open Source Robotics Alliance (OSRA), 2025
-- Mentored lab members on ROS 2, SLAM and sensor fusion, and teach a free [ROS 2 course](https://ambarishgk.github.io/ROS2-Tutorial/)
+- Mentored lab members on ROS 2, SLAM and sensor fusion, and teach a free [ROS 2 course](https://ambarishgk.me/ROS2-Tutorial/)
 
 ---
 
@@ -43,7 +43,7 @@ Robotics Engineer at [Toborlife.ai](https://toborlife.ai) · M.S. Computer Engin
 
 **[Robot Lab](https://ambarishgk.me/lab/)** - 38 real robot models (arms, robot dogs, humanoids, hands) you can move in the browser. [Source](https://github.com/AmbarishGK/lab)
 
-**[ROS 2 course](https://ambarishgk.github.io/ROS2-Tutorial/)** - free course, from the first node to Nav2. [Source](https://github.com/AmbarishGK/ROS2-Tutorial)
+**[ROS 2 course](https://ambarishgk.me/ROS2-Tutorial/)** - free course, from the first node to Nav2. [Source](https://github.com/AmbarishGK/ROS2-Tutorial)
 
 **[PS5 DualSense ROS 2 wrapper](https://github.com/AmbarishGK/joy_ps5_ros2)** - use a PS5 controller for robot teleoperation.
 
