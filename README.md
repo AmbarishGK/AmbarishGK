@@ -10,7 +10,7 @@ Robotics Engineer at [Toborlife.ai](https://toborlife.ai) · M.S. Computer Engin
 
 ### 🔭 Work
 
-**[MoRAL](https://huggingface.co/AmbarishGK/moral-v4-nuscenes)** - VLM fine-tuned for 3D autonomous driving scene reasoning on nuScenes. BEV + radar inputs, zone F1=0.89, 42 tok/s at 4.61 GB VRAM. Fine-tuned 2B outperforms zero-shot 8B on safety-critical decisions. Presented at IEEE IMC 2026 in Fukuoka, proceedings to appear. [Paper](https://arxiv.org/abs/2608.02449)
+**[MoRAL](https://ambarishgk.me/publications.html#moral)** - VLM fine-tuned for 3D autonomous driving scene reasoning on nuScenes. BEV + radar inputs, zone F1=0.89, 42 tok/s at 4.61 GB VRAM. Fine-tuned 2B outperforms zero-shot 8B on safety-critical decisions. Presented at IEEE IMC 2026 in Fukuoka, proceedings to appear. [Paper](https://arxiv.org/abs/2608.02449)
 
 **Toborlife** - Teleop data collection, VLA training and on-robot inference for Unitree G1 humanoids and Go2 and A2 quadrupeds, including dexterous hands, with a focus on real-time latency. I also work with the Unitree H2 humanoid. More on that work later, where I am allowed to share it.
 
