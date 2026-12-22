@@ -72,7 +72,7 @@ Robotics Engineer at [Toborlife.ai](https://toborlife.ai) · M.S. Computer Engin
 
 ### 📦 Background
 
-3 years production SWE at SmartHub.ai: 10K+ cameras, 15K+ devices across enterprise clients, 97% OTA pipeline improvement (5 hours to 7 minutes), Python and Golang SDKs adopted by 4K+ devices, YOLO models on live security feeds.
+Nearly 3 years of production SWE at SmartHub.ai (May 2021 to Jan 2024): 10K+ cameras, 15K+ devices across enterprise clients, 97% OTA pipeline improvement (5 hours to 7 minutes), Python and Golang SDKs adopted by 4K+ devices, YOLO models on live security feeds.
 
 ---
 
