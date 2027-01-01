@@ -41,7 +41,7 @@ Robotics Engineer at [Toborlife.ai](https://toborlife.ai) · M.S. Computer Engin
 
 ### 🧪 Try it
 
-**[Robot Lab](https://ambarishgk.me/lab/)** - 38 real robot models (arms, robot dogs, humanoids, hands) you can move in the browser. [Source](https://github.com/AmbarishGK/lab)
+**[Robot Lab](https://ambarishgk.me/lab/)** - more than 50 real robot models (arms, mobile robots, robot dogs, humanoids, hands) you can move in the browser. [Source](https://github.com/AmbarishGK/lab)
 
 **[ROS 2 course](https://ambarishgk.me/ROS2-Tutorial/)** - free course, from the first node to Nav2. [Source](https://github.com/AmbarishGK/ROS2-Tutorial)
 
