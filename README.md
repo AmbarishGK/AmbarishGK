@@ -4,13 +4,13 @@ Physical AI engineer and researcher. I build perception, reasoning, and autonomy
 
 Robotics Engineer at [Toborlife.ai](https://toborlife.ai) · M.S. Computer Engineering, SJSU
 
-**[🌐 Portfolio: ambarishgk.me](https://ambarishgk.me)** &nbsp;·&nbsp; [🤖 Robot Lab](https://ambarishgk.me/lab/) &nbsp;·&nbsp; [📄 Resume (Aug 2025)](https://ambarishgk.me/assets/Ambarish_Resume.pdf)
+**[🌐 Portfolio: ambarishgk.com](https://ambarishgk.com)** &nbsp;·&nbsp; [🤖 Robot Lab](https://ambarishgk.com/lab/) &nbsp;·&nbsp; [📄 Resume (Aug 2025)](https://ambarishgk.com/assets/Ambarish_Resume.pdf)
 
 ---
 
 ### 🔭 Work
 
-**[MoRAL](https://ambarishgk.me/publications.html#moral)** - VLM fine-tuned for 3D autonomous driving scene reasoning on nuScenes. BEV + radar inputs, zone F1=0.89, 42 tok/s at 4.61 GB VRAM. Fine-tuned 2B outperforms zero-shot 8B on safety-critical decisions. Published at IEEE IMC 2026 in Fukuoka. [Paper](https://arxiv.org/abs/2608.02449) · [IEEE](https://doi.org/10.1109/imc72945.2026.00016)
+**[MoRAL](https://ambarishgk.com/publications.html#moral)** - VLM fine-tuned for 3D autonomous driving scene reasoning on nuScenes. BEV + radar inputs, zone F1=0.89, 42 tok/s at 4.61 GB VRAM. Fine-tuned 2B outperforms zero-shot 8B on safety-critical decisions. Published at IEEE IMC 2026 in Fukuoka. [Paper](https://arxiv.org/abs/2608.02449) · [IEEE](https://doi.org/10.1109/imc72945.2026.00016)
 
 **Toborlife** - Teleop data collection, VLA training and on-robot inference for Unitree G1 humanoids and Go2 and A2 quadrupeds, including dexterous hands, with a focus on real-time latency. I also work with the Unitree H2 humanoid. More on that work later, where I am allowed to share it.
 
@@ -35,15 +35,15 @@ Robotics Engineer at [Toborlife.ai](https://toborlife.ai) · M.S. Computer Engin
 - Talk and poster at the NSF RINGS PI3 Meeting at Qualcomm (Feb 2025), for our lab's cooperative perception project
 - Volunteer at Humanoids Summit 2025, PyTorch Conference 2025, TechCrunch Disrupt 2025 and other robotics conferences
 - Supporting Member of the Open Source Robotics Alliance (OSRA), 2025
-- Mentored lab members on ROS 2, SLAM and sensor fusion, and teach a free [ROS 2 course](https://ambarishgk.me/ROS2-Tutorial/)
+- Mentored lab members on ROS 2, SLAM and sensor fusion, and teach a free [ROS 2 course](https://ambarishgk.com/ROS2-Tutorial/)
 
 ---
 
 ### 🧪 Try it
 
-**[Robot Lab](https://ambarishgk.me/lab/)** - more than 50 real robot models (arms, mobile robots, robot dogs, humanoids, hands) you can move in the browser. [Source](https://github.com/AmbarishGK/lab)
+**[Robot Lab](https://ambarishgk.com/lab/)** - more than 50 real robot models (arms, mobile robots, robot dogs, humanoids, hands) you can move in the browser. [Source](https://github.com/AmbarishGK/lab)
 
-**[ROS 2 course](https://ambarishgk.me/ROS2-Tutorial/)** - free course, from the first node to Nav2. [Source](https://github.com/AmbarishGK/ROS2-Tutorial)
+**[ROS 2 course](https://ambarishgk.com/ROS2-Tutorial/)** - free course, from the first node to Nav2. [Source](https://github.com/AmbarishGK/ROS2-Tutorial)
 
 **[PS5 DualSense ROS 2 wrapper](https://github.com/AmbarishGK/joy_ps5_ros2)** - use a PS5 controller for robot teleoperation.
 
@@ -84,11 +84,11 @@ Nearly 3 years of production SWE at SmartHub.ai (May 2021 to Jan 2024): 10K+ cam
 
 ### 💼 Open to work
 
-Authorized to work in the US. Open to robotics roles and to relocation. More at [ambarishgk.me](https://ambarishgk.me).
+Authorized to work in the US. Open to robotics roles and to relocation. More at [ambarishgk.com](https://ambarishgk.com).
 
 ---
 
-[🌐 ambarishgk.me](https://ambarishgk.me) &nbsp;|&nbsp;
+[🌐 ambarishgk.com](https://ambarishgk.com) &nbsp;|&nbsp;
 [🤗 HuggingFace](https://huggingface.co/AmbarishGK) &nbsp;|&nbsp;
 [💼 LinkedIn](https://linkedin.com/in/ambarishgk) &nbsp;|&nbsp;
 [🎓 Google Scholar](https://scholar.google.com/citations?user=sLWrPEAAAAAJ) &nbsp;|&nbsp;
